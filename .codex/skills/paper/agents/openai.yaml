@@ -1,0 +1,7 @@
+interface:
+  display_name: "Paperwise"
+  short_description: "Search, annotate, digest, and cite academic papers"
+  default_prompt: "Use $paper to find papers, annotate a local PDF as HTML, create an arXiv digest, or generate APA and BibTeX citations."
+
+policy:
+  allow_implicit_invocation: true

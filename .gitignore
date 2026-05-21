@@ -11,3 +11,8 @@
 .env
 *.key
 *.pem
+
+# Paper source files are usually copyrighted or private.
+论文pdf/*.pdf
+论文pdf/**/*.pdf
+*.epub

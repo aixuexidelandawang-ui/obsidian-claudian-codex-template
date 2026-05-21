@@ -85,3 +85,4 @@ which codex
 不要把自己的 `.claudian/sessions/` 上传到网上，里面可能有历史对话。
 
 不要上传 API key、论文全文、私人笔记和任何未授权材料。
+
