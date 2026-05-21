@@ -1,0 +1,13 @@
+.DS_Store
+
+# Claudian local state
+.claudian/sessions/
+
+# Obsidian local workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Never commit secrets
+.env
+*.key
+*.pem
